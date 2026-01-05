@@ -1,0 +1,18 @@
+<svg width="1000" height="500" viewBox="0 0 1000 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="500" rx="8" fill="#FFFFFF"/>
+  <rect x="150" y="100" width="300" height="120" rx="12" fill="#F3F4F6"/>
+  <rect x="550" y="100" width="300" height="120" rx="12" fill="#F3F4F6"/>
+  <rect x="150" y="250" width="700" height="200" rx="12" fill="#F3F4F6"/>
+  
+  <!-- Logo in center -->
+  <circle cx="500" cy="340" r="40" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <path d="M500 315C490 315 480 325 490 335C500 345 510 335 500 315Z" fill="url(#paint0_linear)"/>
+  <circle cx="485" cy="305" r="5" fill="#FA7A6F"/>
+  
+  <defs>
+    <linearGradient id="paint0_linear" x1="485" y1="315" x2="500" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#61A0E6"/>
+      <stop offset="1" stop-color="#5CD1E6"/>
+    </linearGradient>
+  </defs>
+</svg>

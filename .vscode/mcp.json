@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "Sentry": {
+      // "url": "https://mcp.sentry.dev/mcp/abc-ix1/javascript-nextjs",
+      "url": "https://mcp.sentry.dev/mcp/shayansolutions-17/javascript-nextjs",
+      "type": "http"
+    }
+  }
+}
